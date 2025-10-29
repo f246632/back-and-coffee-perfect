@@ -1,0 +1,355 @@
+{
+  "business_name": "Back and Coffee Perfect",
+  "also_known_as": "Back Spezi (possibly same location or related business)",
+  "last_updated": "2025-10-24",
+
+  "contact": {
+    "address": "Grünauer Straße 32, 12557 Berlin (Köpenick)",
+    "phone": "030 55283901",
+    "email": "Not found",
+    "website": "https://www.backandcoffeeperfect-berlin.de",
+    "hours": {
+      "note": "Conflicting information found - verification needed",
+      "source_1": {
+        "monday_saturday": "09:00-02:00",
+        "sunday": "Closed"
+      },
+      "source_2": {
+        "monday": "06:00-16:00",
+        "tuesday_saturday": "06:00-16:00",
+        "sunday": "07:00-16:00"
+      },
+      "source_3_back_spezi": {
+        "monday_friday": "06:00-17:00",
+        "saturday": "07:00-14:00",
+        "sunday": "08:00-14:00"
+      }
+    },
+    "coordinates": {
+      "latitude": "52.44205",
+      "longitude": "13.56944"
+    }
+  },
+
+  "social_media": {
+    "instagram": "Not found",
+    "facebook": "Not found",
+    "tripadvisor": "Not found",
+    "note": "No social media presence detected in search results"
+  },
+
+  "online_presence": {
+    "delivery_platforms": [
+      {
+        "platform": "Lieferando.de",
+        "url": "https://www.lieferando.de/speisekarte/back-and-coffee-perfect"
+      },
+      {
+        "platform": "Wolt",
+        "url": "https://wolt.com/de/deu/berlin/restaurant/back-coffee-perfect",
+        "delivery_radius": "3km",
+        "delivery_method": "Own fleet and pickup"
+      }
+    ],
+    "website_platform": "Own website (backandcoffeeperfect-berlin.de)"
+  },
+
+  "menu_info": {
+    "cuisine_type": "Turkish-German Bakery & Cafe",
+    "price_range": "€€ (moderate)",
+    "categories": [
+      {
+        "category": "Mezze",
+        "items": [
+          {"name": "Sarma (4 Stk)", "price": "€4.50"},
+          {"name": "Eingelegte Bohnen", "price": "€3.50"}
+        ]
+      },
+      {
+        "category": "Warm Dishes",
+        "items": [
+          {"name": "Manti (filled dough pocket with ground meat)", "price": "€9.90"}
+        ]
+      },
+      {
+        "category": "Sandwiches",
+        "items": [
+          {"name": "Belegtes Brötchen Nach Wahl (customizable)", "price": "€3.60"}
+        ]
+      },
+      {
+        "category": "Pastries & Baked Goods",
+        "items": [
+          {"name": "Donuts (pink, chocolate, blue)", "price": "€2.50 each"},
+          {"name": "Muffin", "price": "€2.70"},
+          {"name": "Streuselschnecke", "price": "€2.00"},
+          {"name": "Schoko Brownie", "price": "€3.00"},
+          {"name": "Mohn Streusel Kuchen", "price": "€3.00"}
+        ]
+      },
+      {
+        "category": "Breads",
+        "items": [
+          {"name": "Brötchen", "price": "€0.60"},
+          {"name": "Simit", "price": "€2.00"},
+          {"name": "Laugenbrezel", "price": "€2.00"}
+        ]
+      },
+      {
+        "category": "Beverages",
+        "items": [
+          "Red Bull",
+          "Water",
+          "Coca-Cola, Fanta, Sprite",
+          "Tea",
+          "Coffee drinks",
+          "Jack Daniels (€28.00)",
+          "Absolut Vodka (€22.50)"
+        ]
+      }
+    ]
+  },
+
+  "specialties": [
+    "Homemade Manti (Turkish dumplings)",
+    "Turkish Simit (sesame bread rings)",
+    "Mezze plates",
+    "Fresh donuts (multiple flavors)",
+    "Warming soups",
+    "Crispy baked goods",
+    "Turkish-German fusion offerings"
+  ],
+
+  "online_mentions": [
+    {
+      "source": "speisen.com",
+      "url": "https://speisen.com/eintrag/back-and-coffee-perfect/",
+      "note": "Listed in restaurant directory"
+    },
+    {
+      "source": "11880.com Business Directory",
+      "url": "https://www.11880.com/branchenbuch/berlin/070940975B107434372/back-spezi.html",
+      "note": "Listed as Back Spezi at same address"
+    },
+    {
+      "source": "Yelp",
+      "url": "https://www.yelp.com/biz/back-spezi-berlin",
+      "rating": "4.1",
+      "note": "Listed as Back Spezi - freshest Backwaren in the area"
+    }
+  ],
+
+  "competitor_insights": {
+    "berlin_specialty_coffee_scene": [
+      {
+        "name": "Father Carpenter",
+        "note": "#1 spot for specialty coffee, roasting own beans in-house since 2023",
+        "relevance": "High - Berlin specialty coffee leader"
+      },
+      {
+        "name": "Bonanza Coffee Roasters",
+        "founded": "2006",
+        "note": "Beacon of excellence among Berlin coffee roasters",
+        "relevance": "High - Established specialty roaster"
+      },
+      {
+        "name": "The Barn",
+        "awards": "Europe's Best Independent Coffee Shop 2018",
+        "locations": "10 locations in Berlin",
+        "relevance": "High - Multi-location success model"
+      },
+      {
+        "name": "Five Elephant",
+        "type": "Specialty coffee roastery, bakery, and café",
+        "relevance": "High - Similar bakery + coffee model"
+      },
+      {
+        "name": "19grams",
+        "founded": "2002",
+        "note": "Long-standing Berlin specialty coffee brand",
+        "relevance": "Medium - Established presence"
+      }
+    ],
+    "kopenick_area": [
+      {
+        "name": "Traditional Café (Alt-Köpenick 16)",
+        "features": "Cozy interior, terrace with Dahme river view, homemade cakes",
+        "hours": "Daily 10:00-18:30",
+        "note": "20 years in Köpenick, historic location advantage",
+        "relevance": "High - Direct local competitor"
+      }
+    ],
+    "german_bakery_chains": [
+      {
+        "name": "Zeit für Brot",
+        "style": "Traditional craft + contemporary approach",
+        "website": "zeitfuerbrot.com",
+        "note": "Berlin-based chain, modern website design",
+        "relevance": "High - Design inspiration"
+      },
+      {
+        "name": "Bavarian Bakery",
+        "website_features": "Quality images, video, optional music, huge logo, one-click ordering",
+        "relevance": "Medium - Website design inspiration"
+      }
+    ]
+  },
+
+  "website_design_inspiration": {
+    "modern_trends_2025": [
+      {
+        "trend": "Minimalist Grid Layout",
+        "example": "TOAD Bakery",
+        "features": [
+          "Professional product photography",
+          "Clear pricing",
+          "Strong typography",
+          "Ample white space",
+          "Simple navigation",
+          "Avoids traditional bakery clichés"
+        ]
+      },
+      {
+        "trend": "E-commerce First Design",
+        "example": "Ginger & White",
+        "features": [
+          "Clear product categorization",
+          "Lifestyle photography",
+          "Efficient online shopping",
+          "Cozy café atmosphere balance"
+        ]
+      },
+      {
+        "trend": "Berlin-Style Minimalism",
+        "example": "CAKE rebrand",
+        "features": [
+          "Clean and minimal",
+          "Modern yet classic",
+          "Customer service focused"
+        ]
+      },
+      {
+        "trend": "Artisan Craftsmanship Focus",
+        "example": "Fabrique",
+        "features": [
+          "Full-width imagery",
+          "Clean typography",
+          "Warm backgrounds",
+          "Artisanal appeal"
+        ]
+      },
+      {
+        "trend": "Pastel Color Blocking",
+        "example": "Magnolia Bakery",
+        "features": [
+          "Professional photography",
+          "Logical navigation",
+          "Prominent hero section",
+          "Organized product categories"
+        ]
+      }
+    ],
+    "essential_features": [
+      "Mobile responsive design (critical for local search)",
+      "Online ordering system",
+      "Menu displays with pricing",
+      "Food photography galleries",
+      "E-commerce integration with payment processing",
+      "Contact information and location mapping",
+      "Operating hours",
+      "High-quality product photography with natural lighting"
+    ],
+    "color_psychology": [
+      "Warm colors and friendly fonts for welcoming atmosphere",
+      "Pastel color blocking (mint green, coral)",
+      "Warm backgrounds for artisanal appeal",
+      "White space for modern, clean aesthetic"
+    ],
+    "technical_requirements": [
+      "Mobile-first design (most local bakery searches on mobile)",
+      "Fast loading times",
+      "Clear CTAs for ordering",
+      "Integration with delivery platforms",
+      "SEO optimization for local search"
+    ]
+  },
+
+  "market_positioning": {
+    "unique_selling_points": [
+      "Turkish-German fusion cuisine",
+      "Homemade specialties (Manti, Mezze)",
+      "Extended late hours (possibly until 02:00)",
+      "Delivery availability",
+      "Köpenick location (less competition than central Berlin)"
+    ],
+    "gaps_identified": [
+      {
+        "area": "Social Media Presence",
+        "impact": "high",
+        "suggestion": "Establish Instagram and Facebook accounts with regular posting schedule"
+      },
+      {
+        "area": "Online Reviews",
+        "impact": "high",
+        "suggestion": "Encourage customers to leave reviews on Google, TripAdvisor"
+      },
+      {
+        "area": "Website Clarity",
+        "impact": "medium",
+        "suggestion": "Clarify opening hours, add high-quality photos, improve online ordering UX"
+      },
+      {
+        "area": "Brand Confusion",
+        "impact": "medium",
+        "suggestion": "Clarify relationship between 'Back and Coffee Perfect' and 'Back Spezi'"
+      },
+      {
+        "area": "Specialty Coffee Market",
+        "impact": "low",
+        "suggestion": "Consider specialty coffee offerings to compete with Berlin's thriving coffee scene"
+      }
+    ]
+  },
+
+  "recommendations": {
+    "immediate_priorities": [
+      "Verify and standardize business hours across all platforms",
+      "Create Instagram business account with professional food photography",
+      "Set up Google My Business and encourage reviews",
+      "Improve website with modern, mobile-first design",
+      "Professional product photography for menu items"
+    ],
+    "medium_term": [
+      "Develop social media marketing strategy",
+      "Create Facebook page and integrate with website",
+      "List on TripAdvisor",
+      "Implement online ordering directly through website",
+      "SEO optimization for 'Café Köpenick' and local searches"
+    ],
+    "long_term": [
+      "Consider specialty coffee offerings",
+      "Expand menu with seasonal items",
+      "Build email marketing list",
+      "Partner with local events and businesses",
+      "Develop loyalty program"
+    ]
+  },
+
+  "research_notes": {
+    "data_quality": "Mixed - found basic information but limited online presence",
+    "challenges": [
+      "Conflicting business hours across sources",
+      "Name confusion (Back and Coffee Perfect vs Back Spezi)",
+      "No social media presence found",
+      "Limited customer reviews available",
+      "Minimal online visibility beyond delivery platforms"
+    ],
+    "strengths": [
+      "Has own website domain",
+      "Listed on major delivery platforms (Lieferando, Wolt)",
+      "Clear address and location",
+      "Diverse menu with unique offerings",
+      "Presence in business directories"
+    ]
+  }
+}
